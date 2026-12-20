@@ -21,9 +21,7 @@ export default async function Root({ children }: { children: React.ReactNode }) 
             {user && <Link href="/dashboard">لوحتي</Link>}
             {profile?.role === "admin" && <Link href="/admin">لوحة الإدارة</Link>}
             <span className="me-auto" />
-            {user ? (
-              <form action="/auth/signout" method="post"><button>خروج</button></form>
-            ) : <Link href="/login">دخول / تسجيل</Link>}
+            <Link href="/tutor">المدرس الذكي</Link>
           </nav>
         </header>
         <main className="mx-auto max-w-6xl px-5 py-10">{children}</main>
